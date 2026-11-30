@@ -88,7 +88,7 @@ Let's add a new test to `tests/test_factorial.py`:
 ```python
     def test_negative(self):
         with self.assertRaises(ValueError):
-          factorial(-1)
+            factorial(-1)
 ```
 
 So here, we use `unittest`'s built-in `assertRaises()` (instead of `assertEquals()`) to test for a `ValueError` exception occurring when we run `factorial(-1)`.
